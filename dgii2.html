@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Información Tributaria</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:#f6ffe3;
+  padding:20px;
+}
+
+header{
+  text-align:center;
+  padding:30px 20px;
+  background:linear-gradient(135deg,#8dff00,#cfff6a);
+  color:#2f4f00;
+  border-radius:20px;
+  animation:fade 1s ease;
+}
+
+header h1{
+  font-size:2.2rem;
+}
+
+section{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.15);
+  text-align:center;
+  opacity:0;
+  transform:translateY(30px);
+  animation:cardIn 0.8s ease forwards;
+}
+
+.card:nth-child(1){animation-delay:0.2s;}
+.card:nth-child(2){animation-delay:0.5s;}
+.card:nth-child(3){animation-delay:0.8s;}
+.card:nth-child(4){animation-delay:1.1s;}
+
+.icon{
+  font-size:3rem;
+  margin-bottom:15px;
+}
+
+.card h3{
+  color:#5da500;
+  margin-bottom:10px;
+}
+
+.card p{
+  color:#444;
+  font-size:0.95rem;
+}
+
+.info-extensa{
+  margin-top:50px;
+  background:white;
+  padding:35px;
+  border-radius:20px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.15);
+  animation:fade 1.2s ease;
+}
+
+.info-extensa h2{
+  color:#5da500;
+  margin-bottom:15px;
+}
+
+@keyframes cardIn{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@keyframes fade{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+@media(max-width:600px){
+  header h1{
+    font-size:1.8rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Servicios Tributarios Digitales</h1>
+  <p>Inspirado en el diseño institucional de la DGII</p>
+</header>
+
+<section>
+  <div class="card">
+    <div class="icon">🧾</div>
+    <h3>Declaraciones</h3>
+    <p>Presenta declaraciones de impuestos de manera rápida y segura.</p>
+  </div>
+
+  <div class="card">
+    <div class="icon">💳</div>
+    <h3>Pagos</h3>
+    <p>Realiza pagos electrónicos sin filas ni desplazamientos.</p>
+  </div>
+
+  <div class="card">
+    <div class="icon">📊</div>
+    <h3>Consultas</h3>
+    <p>Accede a estados de cuenta, balances y reportes fiscales.</p>
+  </div>
+
+  <div class="card">
+    <div class="icon">🔐</div>
+    <h3>Seguridad</h3>
+    <p>Protección de datos y autenticación segura del contribuyente.</p>
+  </div>
+</section>
+
+<div class="info-extensa">
+  <h2>¿Qué es la Oficina Virtual Tributaria?</h2>
+  <p>
+    Es una plataforma digital que permite a los contribuyentes gestionar
+    trámites fiscales en línea, optimizando tiempo, reduciendo errores y
+    garantizando transparencia en los procesos tributarios.
+    <br><br>
+    Incluye servicios como declaraciones, pagos, consultas, certificaciones
+    y notificaciones oficiales, accesibles desde computadoras y dispositivos móviles.
+  </p>
+</div>
+
+</body>
+</html>
